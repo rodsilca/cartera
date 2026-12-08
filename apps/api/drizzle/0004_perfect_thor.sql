@@ -1,0 +1,1 @@
+ALTER TABLE "portfolio_entries" ADD COLUMN "reference_balance" numeric(40, 16);

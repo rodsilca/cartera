@@ -1,0 +1,1 @@
+ALTER TABLE "securities" ALTER COLUMN "cvm_code" DROP NOT NULL;

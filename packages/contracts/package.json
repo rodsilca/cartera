@@ -1,0 +1,37 @@
+{
+  "name": "@carteira/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "exports": {
+    "./analyses": {
+      "types": "./dist/analyses.d.ts",
+      "default": "./dist/analyses.js"
+    },
+    "./market-data": {
+      "types": "./dist/market-data.d.ts",
+      "default": "./dist/market-data.js"
+    },
+    "./catalog": {
+      "types": "./dist/catalog.d.ts",
+      "default": "./dist/catalog.js"
+    },
+    "./valuation": {
+      "types": "./dist/valuation.d.ts",
+      "default": "./dist/valuation.js"
+    },
+    "./freshness": {
+      "types": "./dist/freshness.d.ts",
+      "default": "./dist/freshness.js"
+    },
+    "./portfolio": {
+      "types": "./dist/portfolio.d.ts",
+      "default": "./dist/portfolio.js"
+    }
+  }
+}

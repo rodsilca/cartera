@@ -1,0 +1,32 @@
+{
+  "name": "@carteira/valuation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "decimal.js": "10.6.0",
+    "@carteira/contracts": "0.1.0"
+  },
+  "exports": {
+    "./model": {
+      "types": "./dist/model.d.ts",
+      "default": "./dist/model.js"
+    },
+    "./snapshot-model": {
+      "types": "./dist/snapshot-model.d.ts",
+      "default": "./dist/snapshot-model.js"
+    },
+    "./resolve-input": {
+      "types": "./dist/resolve-input.d.ts",
+      "default": "./dist/resolve-input.js"
+    },
+    "./decimal": {
+      "types": "./dist/decimal.d.ts",
+      "default": "./dist/decimal.js"
+    }
+  }
+}

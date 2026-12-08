@@ -1,0 +1,8 @@
+{
+  "tool": "image_gen.imagegen",
+  "approved": true,
+  "approval": "User selected proposal 2 with removal of brapi below index; timestamp remains.",
+  "prompt": "Edit this UI screenshot with exactly one localized text change. Under the Ibovespa quotation in the upper right navigation row, replace the small second line \"brapi · 13:42 · Manaus\" with exactly \"13:42 · Manaus\", left aligned to the same position. Remove the word brapi and the following separator only from that small header line. Preserve EVERYTHING else unchanged: dimensions, layout, colors, typography, logo, nav pills, quote figures, buttons, portfolio body, all text and the existing footer disclaimer. This is a surgical UI mockup text edit, not a redesign. No other changes.",
+  "image": "02-navegacao-em-pilula-v2.png",
+  "scope": "Visual proposal only; no application code changed."
+}

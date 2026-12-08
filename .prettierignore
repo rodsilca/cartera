@@ -1,0 +1,14 @@
+node_modules
+.next
+.next-e2e
+.env
+.cache
+tmp
+output
+docs/references
+drizzle/meta
+apps/api/drizzle/meta
+dist
+package-lock.json
+test-results
+playwright-report

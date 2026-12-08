@@ -1,0 +1,22 @@
+{
+  "name": "@carteira/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "dotenv": "18.0.9",
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1",
+    "yauzl": "3.4.0",
+    "zod": "4.6.7",
+    "@carteira/contracts": "0.1.0",
+    "@carteira/valuation": "0.1.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "carteira-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build:packages && node scripts/run-apps.mjs dev",
+    "dev:web": "npm run dev --workspace @carteira/web",
+    "dev:api": "npm run dev --workspace @carteira/api",
+    "build": "npm run build:packages && npm run build --workspace @carteira/api && npm run build --workspace @carteira/web",
+    "build:packages": "npm run build --workspace @carteira/contracts && npm run build --workspace @carteira/valuation",
+    "start": "node scripts/run-apps.mjs start",
+    "typecheck": "npm run build:packages && node scripts/check-boundaries.mjs && npm run typecheck --workspaces && tsc --noEmit",
+    "test": "npm run build:packages && vitest run",
+    "test:e2e": "npm run build:packages && tsx scripts/test-e2e.ts",
+    "test:runtime": "npm run build && node scripts/check-runtime.mjs start && node scripts/check-runtime.mjs dev",
+    "format": "prettier --write apps packages scripts tests *.ts *.json compose.yaml infra",
+    "format:check": "prettier --check apps packages scripts tests *.ts *.json compose.yaml infra",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "npm run build:packages && tsx apps/api/scripts/migrate.ts",
+    "db:check": "npm run build:packages && tsx apps/api/scripts/check-database.ts",
+    "data:import": "npm run build:packages && tsx apps/api/scripts/import-cvm.ts",
+    "setup": "node scripts/setup.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.28.2"
+    }
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "26.6.6",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/yauzl": "3.4.0",
+    "drizzle-kit": "0.31.11",
+    "prettier": "3.9.10",
+    "tailwindcss": "4.3.3",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "4.1.12",
+    "dotenv": "18.0.9",
+    "pg": "8.23.1",
+    "drizzle-orm": "0.45.4"
+  },
+  "workspaces": [
+    "packages/contracts",
+    "packages/valuation",
+    "apps/api",
+    "apps/web"
+  ]
+}

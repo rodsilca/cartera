@@ -1,0 +1,1 @@
+ALTER TABLE "portfolio_entries" ADD COLUMN "sequence" bigserial NOT NULL;
